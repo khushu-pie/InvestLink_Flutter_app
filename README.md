@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 InvestLink
 
 > A smart, offline-first Flutter app that gives **personalized investment recommendations** based on your age, risk appetite, and investment timeline — with a built-in ROI calculator and financial education hub.
@@ -209,3 +210,6 @@ flutter build ios --release
 ## 📄 License
 
 This project is for educational/personal use. Feel free to fork and build on it!
+=======
+# InvestLink_Flutter_app
+>>>>>>> 9a2d1a5c8dbaf5a27d99f5a28260bced5c0bfe05
